@@ -1,0 +1,7 @@
+# html5-games
+
+Free online tool - Support with ETH: `0x2F8D56BD2DbC88F20977dc2e4A532Cd3b9f216A9`
+
+## Donate ETH
+`0x2F8D56BD2DbC88F20977dc2e4A532Cd3b9f216A9`
+
